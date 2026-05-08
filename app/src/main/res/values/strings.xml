@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">FixItNow</string>
+
+    <string name="titulo_bienvenida">¡Bienvenido a FixItNow!</string>
+    <string name="hint_nombre">Ingresá tu nombre</string>
+    <string name="btn_comenzar">COMENZAR</string>
+    <string name="error_nombre_vacio">Por favor, ingresá tu nombre</string>
+
+    <string name="saludo_placeholder">Hola, Usuario</string>
+    <string name="subtitulo_menu">Seleccioná un servicio para tu PC:</string>
+    <string name="btn_servicio_limpieza">Limpieza y Pasta Térmica</string>
+    <string name="btn_servicio_optimizacion">Optimización de Software</string>
+    <string name="btn_servicio_reparacion">Reparación de Hardware</string>
+
+    <string name="titulo_detalle_placeholder">Nombre del Servicio</string>
+    <string name="desc_detalle_placeholder">Aquí irá la descripción detallada del servicio seleccionado.</string>
+    <string name="btn_solicitar">SOLICITAR PRESUPUESTO</string>
+
+    <string name="servicio_limpieza_nombre">Limpieza Completa</string>
+    <string name="desc_limpieza">Incluye limpieza profunda de componentes, soplado de polvo y cambio de pasta térmica de alta calidad.</string>
+    <string name="desc_optimizacion">Mejoramos la velocidad de tu PC mediante limpieza de archivos temporales y configuración de inicio.</string>
+    <string name="desc_reparacion">Diagnóstico técnico para fallas de hardware y reemplazo de componentes defectuosos.</string>
+
+    <string name="mensaje_agradecimiento_base">¡Gracias por contactarnos!</string>
+    <string name="btn_volver">VOLVER AL INICIO</string>
+</resources>
